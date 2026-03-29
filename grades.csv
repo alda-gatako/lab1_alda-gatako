@@ -1,5 +1,5 @@
 Assignment,Category,Score,Weight
-Quiz1,Formative,60,10
-Quiz2,Formative,55,10
-Project,Formative,70,40
-Exam,Summative,65,40
+Quiz1,Formative,70,20
+Quiz2,Formative,40,20
+Assignment,Formative,60,20
+Exam,Summative,55,40
