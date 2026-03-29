@@ -1,7 +1,5 @@
 import csv
-
 filename = "grades.csv"
-
 try:
     with open(filename, 'r') as file:
         reader = csv.DictReader(file)
